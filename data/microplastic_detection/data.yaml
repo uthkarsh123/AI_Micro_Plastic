@@ -1,0 +1,18 @@
+# Define the root dataset path relative to your main project folder
+path: ./data/microplastic_detection
+
+# Define folders relative to the path above
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 1
+names: ['Microplastic']
+
+# Keep your Roboflow metadata for reference
+roboflow:
+  workspace: revati-chandekar
+  project: microplastic_detection
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/revati-chandekar/microplastic_detection/dataset/1
